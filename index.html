@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROJECT ZERO | IRON GATE Verification</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <div class="logo-block">
+        <div class="logo-main">
+          <span class="logo-project">PROJECT</span>
+          <span class="logo-zero">ZERO</span>
+          <span class="logo-sub">IRON GATE</span>
+        </div>
+        <div class="logo-tag">HUNTER x HACKER</div>
+      </div>
+
+      <div class="pilot-block">
+        <div class="avatar" aria-label="user avatar">IG</div>
+        <div class="pilot-name" id="username">ISLEM23</div>
+        <div class="online-pill">
+          <span class="status-dot"></span>
+          SYSTEM ONLINE
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="icon-btn" type="button" aria-label="settings">◉</button>
+        <button class="logout-btn" type="button">LOGOUT</button>
+        <button class="icon-btn" type="button" aria-label="notifications">🔔</button>
+        <button class="icon-btn" type="button" aria-label="badges">⬢</button>
+        <button class="sound-btn" id="sound-btn" type="button" aria-pressed="true">SFX ON</button>
+        <div class="clock" id="clock">--:--:-- UTC</div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="layout">
+    <button type="button" class="back-btn" id="back-btn">← BACK</button>
+
+    <section class="hero">
+      <p class="eyebrow">SECURE HUNTER LICENSE VERIFICATION</p>
+      <h1 class="title">PROJECT ZERO // IRON GATE</h1>
+
+      <form id="search-form" class="search-shell" autocomplete="off">
+        <input
+          id="license-input"
+          class="search-input"
+          type="text"
+          placeholder="ENTER LICENSE ID..."
+          spellcheck="false"
+          autofocus
+        />
+        <button id="verify-btn" class="btn btn-primary" type="submit">VERIFY</button>
+        <button id="scan-btn" class="btn btn-secondary" type="button" title="Toggle scanner">
+          <span aria-hidden="true">📷</span>
+          SCAN
+        </button>
+      </form>
+
+      <p class="hint">PRESS ENTER TO VERIFY. USE SCAN FOR CAMERA MODE.</p>
+
+      <div class="demo-ids">
+        <span data-demo="HXH-001">HXH-001</span>
+        <span data-demo="HXH-002">HXH-002</span>
+        <span data-demo="HXH-099">HXH-099</span>
+        <span data-demo="FAKE-000">FAKE-000</span>
+      </div>
+
+      <section id="camera" class="camera" aria-label="camera feed">
+        <div class="camera-inner">
+          <p>CAMERA FEED ACTIVE</p>
+          <small>Align QR / Barcode inside frame</small>
+        </div>
+      </section>
+
+      <section id="scanning" class="scanning" aria-live="polite">
+        <div>> AUTHENTICATING <span id="scanning-id"></span></div>
+        <div class="progress"><div id="bar-fill" class="progress-fill"></div></div>
+      </section>
+    </section>
+
+    <section id="result" class="result-wrap"></section>
+  </main>
+
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
